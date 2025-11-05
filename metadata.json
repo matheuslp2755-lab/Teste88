@@ -1,0 +1,5 @@
+{
+  "name": "SocialConnect",
+  "description": "A simple social network web application built with React and Tailwind CSS, featuring user authentication (login/signup) and a user profile page.",
+  "requestFramePermissions": []
+}
